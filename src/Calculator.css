@@ -1,0 +1,102 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+/* Calculator container */
+.calculator {
+    width: 320px;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 20px;
+    background: linear-gradient(145deg, #2e2e2e, #1c1c1c);
+    box-shadow: 10px 10px 25px #0e0e0e, -10px -10px 25px #3a3a3a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  /* Display screen */
+  .display {
+    width: 100%;
+    height: 60px;
+    background: #000;
+    color: #0f0;
+    font-size: 2rem;
+    font-weight: bold;
+    text-align: right;
+    padding: 10px 15px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: inset 3px 3px 8px #111, inset -3px -3px 8px #222;
+    overflow-x: auto;
+  }
+  
+  /* Buttons grid */
+  .buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    width: 100%;
+  }
+  
+  /* Buttons style */
+  button {
+    height: 60px;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.4rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s ease;
+    background: linear-gradient(145deg, #3a3a3a, #222);
+    color: white;
+    box-shadow: 4px 4px 10px #111, -4px -4px 10px #3c3c3c;
+  }
+  
+  /* Button hover effect */
+  button:hover {
+    background: linear-gradient(145deg, #444, #1a1a1a);
+    transform: scale(1.05);
+  }
+  
+  /* Clear button */
+  .clear {
+    background: #d9534f;
+    color: white;
+  }
+  
+  .clear:hover {
+    background: #c9302c;
+  }
+  
+  /* Equal button */
+  .equal {
+    grid-column: span 2;
+    background: #0275d8;
+    color: white;
+  }
+  
+  .equal:hover {
+    background: #025aa5;
+  }
+  
+  /* Responsive */
+  @media (max-width: 400px) {
+    .calculator {
+      width: 90%;
+      padding: 15px;
+    }
+  
+    .display {
+      font-size: 1.5rem;
+    }
+  
+    button {
+      font-size: 1.2rem;
+    }
+  }
+  
